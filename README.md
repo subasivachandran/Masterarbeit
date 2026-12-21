@@ -1,6 +1,7 @@
 # Process-induced deformation in fusion-bonded hybrid components
 
-My master's thesis investigated how heating and cooling during joining affect the shape of steel and fibre-reinforced polymer components. The work combined experiments with finite element analysis in Abaqus. This repository contains the plate models and a steel bending model used to study parts of that problem.
+My master's thesis investigated how heating and cooling during joining affect the bonding of steel and fibre-reinforced polymer components. The work combined experiments with finite element analysis in Abaqus. This repository contains the plate models and a steel bending model used to study parts of that problem.
+Then the results were used in the seat cross-member of a Toyota Camry car model for analyzing the crash behavior and improve the crashworthiness.
 
 ## Model guide
 
