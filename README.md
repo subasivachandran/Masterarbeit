@@ -3,6 +3,8 @@
 My master's thesis investigated how heating and cooling during joining affect the bonding of steel and fibre-reinforced polymer components. The work combined experiments with finite element analysis in Abaqus. This repository contains the plate models and a steel bending model used to study parts of that problem.
 Then the results were used in the seat cross-member of a Toyota Camry car model for analyzing the crash behavior and improve the crashworthiness.
 
+**[Read the master’s thesis (PDF)](Masterthesis_Suba%20Siva%20Chandran.pdf)** · Chapter 4 covers the experiments, Chapter 5 explains the finite element models and Chapter 7 presents the results.
+
 ## Model guide
 
 Each Abaqus/CAE database has a matching journal. The journal links below open as text on GitHub, so you can follow the modelling decisions without installing Abaqus.
@@ -25,4 +27,4 @@ Each Abaqus/CAE database has a matching journal. The journal links below open as
 
 Open a copy of the selected `.cae` file in a compatible Abaqus/CAE release. The journals record Abaqus 2017 sessions and include intermediate edits, local paths and job messages. Review the active model and job settings before running a new analysis.
 
-The repository contains five databases and their journals. Solver output databases, experimental measurements and the full vehicle model are outside this collection.
+The repository contains the thesis report, five model databases and their journals. The report discusses the vehicle application and experimental results. The full vehicle model and solver output databases are outside this collection.
